@@ -181,8 +181,8 @@ svc power stayon usb
 ```
 
 **Magisk modules installed from root** (all applied only in the ROOT boot):
-- **Universal GMS Doze 1.9.2** — fewer Play Services wakeups
 - **LSPosed 2.2.3** (Zygisk) + **Firefds Kit [R] 11.0.1.2 beta 2** (One UI customisation; *activate it in the LSPosed manager*)
+- ⚠️ **Do NOT install Universal GMS Doze 1.9.2 on this device.** It was the cause of the "map shows only roads on beige, spinner forever, Maps burning 70–100 % CPU" bug. Found by disabling all modules (map OK) and re-enabling one at a time: Zygisk/LSPosed alone = OK, **+ GMS Doze = map broken**, GMS Doze removed = zoomed maps load fine again. It is not in this setup.
 - `hosts_adblock` — systemless hosts file (StevenBlack, ~85k entries) → ad-block without VPN/DNS
 - `tuning` — `service.sh`: `noop` IO scheduler, read-ahead, `swappiness=100`, `vfs_cache_pressure=100`, interactive governor `go_hispeed_load=80`
 
@@ -221,7 +221,8 @@ A tiny Android app (17 KB APK, no Gradle) that answers *"am I rooted right now?"
 | Old app su request denied silently | Prompt timed out | Insert policy: `magisk --sqlite "INSERT OR REPLACE INTO policies (uid, policy, until, logging, notification) VALUES(<uid>, 2, 0, 1, 1)"` |
 | Maps says "Update Google Maps to continue" | Stock 10.62.1 blocked | Sideload 26.49.01 (step 3) |
 | Location stuck in the sea / no blue dot | Play Services reverted to 21.15.15 → network location dead | Sideload 26.49.65 (step 3) |
-| Map tiles blank when zooming | AdGuard Private DNS active | Private DNS → Off |
+| Map tiles blank when zooming (only road lines on beige, spinner, Maps ~70–100 % CPU) | **Universal GMS Doze 1.9.2** Magisk module (also: AdGuard Private DNS can contribute) | Disable/remove the GMS Doze module (touch `/data/adb/modules/universal-gms-doze/disable`, reboot) and set Private DNS → Off. Verified: zoomed maps render fully afterwards |
+| Map tiles load after a fresh sideload but slowly | Sideloaded Maps/GMS never got AOT-compiled (Play Store does it) | `su -c "cmd package compile -m speed -f com.google.android.apps.maps"` |
 | Phone sluggish right after every reboot | GMS/Maps recompile (load avg ~20 for 2–3 min) | Wait; don't judge performance in the first 3 min |
 | `INSTALL_FAILED_UPDATE_INCOMPATIBLE` on rebuilding Root Mode | New debug keystore each build | Keystore is now kept outside `build/` |
 | Magisk app install progress ~0.4 MB/s | Play Store background work | `pm disable-user --user 0 com.android.vending` |
