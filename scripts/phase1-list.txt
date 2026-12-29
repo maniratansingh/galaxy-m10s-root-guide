@@ -1,0 +1,46 @@
+# Phase-1 debloat list — conservative, reversible (pm uninstall --user 0)
+# Group: Facebook preloads
+com.facebook.appmanager
+com.facebook.katana
+com.facebook.services
+com.facebook.system
+# Group: Other third-party preloads
+com.microsoft.skydrive
+com.netflix.mediaclient
+com.netflix.partner.activation
+com.opera.max.preinstall
+# Group: Google bloat (not core services)
+com.google.android.apps.tachyon
+com.google.android.feedback
+# Group: Samsung promo / store / entertainment bloat
+com.samsung.android.app.settings.bixby
+com.samsung.android.spaymini
+com.samsung.android.scloud
+com.samsung.android.themestore
+com.samsung.android.stickercenter
+com.samsung.android.livestickers
+com.samsung.android.dynamiclock
+com.samsung.android.app.reminder
+com.samsung.android.game.gamehome
+com.samsung.android.game.gametools
+com.samsung.discover
+com.samsung.discover.sep
+com.samsung.android.app.watchmanagerstub
+com.samsung.android.mateagent
+com.samsung.android.smartswitchassistant
+com.sec.android.easyMover.Agent
+com.samsung.android.aware.service
+com.samsung.android.beaconmanager
+com.samsung.android.privateshare
+com.samsung.android.app.galaxyfinder
+com.mygalaxy
+com.diotek.sec.lookup.dictionary
+com.aura.oobe.samsung
+com.hiya.star
+com.samsung.storyservice
+com.samsung.gpuwatchapp
+# Group: Samsung telemetry / diagnostics
+com.samsung.android.dqagent
+com.sec.android.diagmonagent
+com.samsung.android.knox.analytics.uploader
+com.samsung.android.securitylogagent

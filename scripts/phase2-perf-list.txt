@@ -1,0 +1,13 @@
+# Phase-2 debloat — performance/RAM round (still NO root, reversible)
+# Heavy background apps that eat RAM/CPU on a 3 GB phone
+com.google.android.googlequicksearchbox
+com.android.vending
+com.google.android.youtube
+com.google.android.projection.gearhead
+com.osp.app.signin
+com.samsung.android.fmm
+com.samsung.android.game.gos
+com.samsung.android.forest
+com.sec.android.app.samsungapps
+com.sec.spp.push
+com.sec.android.widgetapp.samsungapps

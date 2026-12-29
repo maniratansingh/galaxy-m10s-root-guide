@@ -1,0 +1,55 @@
+# Phase-4 permanent purge — extended tier (ROOT, deletes APKs from system partitions)
+# Factory / test / diagnostic / logging apps
+com.sec.factory
+com.sec.factory.camera
+com.sec.factory.cameralyzer
+com.sec.android.app.factorykeystring
+com.sec.android.app.hwmoduletest
+com.sec.android.app.servicemodeapp
+com.sec.android.app.wlantest
+com.sec.android.app.bluetoothtest
+com.sec.epdgtestapp
+com.sec.android.RilServiceModeApp
+com.sec.app.RilErrorNotifier
+com.sec.automation
+com.sec.bcservice
+com.sec.imslogger
+com.samsung.android.networkdiagnostic
+com.samsung.android.da.daagent
+com.samsung.android.bbc.bbcagent
+com.samsung.ipservice
+com.samsung.attribution
+com.samsung.android.app.dofviewer
+com.samsung.android.app.clockpack
+# Casting / sharing / continuity plumbing
+com.samsung.android.smartmirroring
+com.samsung.android.allshare.service.fileshare
+com.samsung.android.allshare.service.mediashare
+com.samsung.android.mdx.kit
+com.samsung.android.mdx.quickboard
+com.samsung.android.mcfds
+com.samsung.android.mcfserver
+com.samsung.android.mfi
+# Knox stack (permanently dead anyway now that warranty bit = 1)
+com.samsung.android.knox.attestation
+com.samsung.android.knox.containeragent
+com.samsung.android.knox.containercore
+com.samsung.android.knox.pushmanager
+com.samsung.knox.securefolder
+com.samsung.klmsagent
+com.samsung.knox.keychain
+com.sec.enterprise.knox.attestation
+com.sec.enterprise.knox.cloudmdm.smdms
+com.sec.enterprise.mdm.services.simpin
+com.samsung.android.container
+com.samsung.android.mdm
+# Google leftovers
+com.google.android.partnersetup
+com.google.mainline.telemetry
+com.google.android.gms.location.history
+# Misc Samsung extras
+com.samsung.android.rubin.app
+com.samsung.android.sm.devicesecurity
+com.samsung.android.sm.policy
+com.samsung.android.smartface
+com.samsung.faceservice
